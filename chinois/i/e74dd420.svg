@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="120" height="120" viewBox="0 0 120 120">
+<path fill-rule="evenodd" fill="#cfeafc" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke="#000" d="M 92 11 C 92 14.867188 73.195312 18 50 18 C 26.804688 18 8 14.867188 8 11 C 8 7.132812 26.804688 4 50 4 C 73.195312 4 92 7.132812 92 11 " transform="matrix(1, 0, 0, -1, 10, 110)"/>
+<path fill="none" stroke-width="7.8" stroke-linecap="round" stroke-linejoin="round" stroke="#000" d="M 72 54 C 96 58 94 26 68 26 " transform="matrix(1, 0, 0, -1, 10, 110)"/>
+<path fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(100%, 100%, 100%)" d="M 72 54 C 96 58 94 26 68 26 " transform="matrix(1, 0, 0, -1, 10, 110)"/>
+<path fill-rule="evenodd" fill="#4fa9e6" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke="#000" d="M 16 62 C 17 32 26 12 46 11 C 66 12 75 32 76 62 Z M 16 62 " transform="matrix(1, 0, 0, -1, 10, 110)"/>
+<path fill-rule="evenodd" fill="#cfeafc" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke="#000" d="M 76 62 C 76 65.867188 62.570312 69 46 69 C 29.429688 69 16 65.867188 16 62 C 16 58.132812 29.429688 55 46 55 C 62.570312 55 76 58.132812 76 62 " transform="matrix(1, 0, 0, -1, 10, 110)"/>
+<path fill-rule="evenodd" fill="#d6a558" stroke-width="1.82" stroke-linecap="round" stroke-linejoin="round" stroke="#000" d="M 71 61 C 71 63.210938 59.808594 65 46 65 C 32.191406 65 21 63.210938 21 61 C 21 58.789062 32.191406 57 46 57 C 59.808594 57 71 58.789062 71 61 " transform="matrix(1, 0, 0, -1, 10, 110)"/>
+<path fill="none" stroke-width="1.82" stroke-linecap="round" stroke-linejoin="round" stroke="#000" d="M 21 40 C 36 34 56 34 71 40 " transform="matrix(1, 0, 0, -1, 10, 110)"/>
+<path fill="none" stroke-width="2.08" stroke-linecap="round" stroke-linejoin="round" stroke="#000" d="M 36 75 C 31 81 41 88 36 95 " transform="matrix(1, 0, 0, -1, 10, 110)"/>
+<path fill="none" stroke-width="2.08" stroke-linecap="round" stroke-linejoin="round" stroke="#000" d="M 50 75 C 45 81 55 88 50 95 " transform="matrix(1, 0, 0, -1, 10, 110)"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="120" height="120" viewBox="0 0 120 120">
+<path fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke="#000" d="M 50 90 L 44 97 " transform="matrix(1, 0, 0, -1, 10, 110)"/>
+<path fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke="#000" d="M 50 90 L 56 97 " transform="matrix(1, 0, 0, -1, 10, 110)"/>
+<path fill-rule="evenodd" fill="#ff9f45" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke="#000" d="M 50 90 L 8 8 L 92 8 Z M 50 90 " transform="matrix(1, 0, 0, -1, 10, 110)"/>
+<path fill-rule="evenodd" fill="#7a4a2b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke="#000" d="M 50 90 C 47 50 38 24 28 8 L 72 8 C 62 24 53 50 50 90 Z M 50 90 " transform="matrix(1, 0, 0, -1, 10, 110)"/>
+<path fill-rule="evenodd" fill="#ffd23f" stroke-width="2.08" stroke-linecap="round" stroke-linejoin="round" stroke="#000" d="M 50 90 C 52 56 60 30 72 8 L 62 8 C 56 30 52 60 50 90 Z M 50 90 " transform="matrix(1, 0, 0, -1, 10, 110)"/>
+<path fill-rule="evenodd" fill="#7ccb5a" stroke-width="2.34" stroke-linecap="round" stroke-linejoin="round" stroke="#000" d="M 46 22 L 36 32 L 36 26 L 22 26 L 22 18 L 36 18 L 36 12 Z M 46 22 " transform="matrix(1, 0, 0, -1, 10, 110)"/>
+<path fill="none" stroke-width="2.08" stroke-linecap="round" stroke-linejoin="round" stroke="#000" d="M 8 8 L 92 8 " transform="matrix(1, 0, 0, -1, 10, 110)"/>
+</svg>

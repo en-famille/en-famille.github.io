@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="120" height="120" viewBox="0 0 120 120">
+<path fill-rule="evenodd" fill="#ffc9a3" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke="#000" d="M 42 14 L 10.78125 19.117188 C 1.847656 18.03125 1.527344 46.242188 10.460938 47.324219 C 2.847656 52.121094 13.320312 76.695312 20.933594 71.898438 C 17.011719 79.996094 35.417969 94.226562 39.34375 86.125 C 39.34375 95.125 60.65625 95.125 60.65625 86.125 C 64.582031 94.226562 82.988281 79.996094 79.066406 71.898438 C 86.679688 76.695312 97.152344 52.121094 89.539062 47.324219 C 98.472656 46.242188 98.152344 18.03125 89.21875 19.117188 L 58 14 Z M 42 14 " transform="matrix(1, 0, 0, -1, 10, 110)"/>
+<path fill="none" stroke-width="1.82" stroke-linecap="round" stroke-linejoin="round" stroke="#000" d="M 45.253906 19.757812 L 10.460938 47.324219 " transform="matrix(1, 0, 0, -1, 10, 110)"/>
+<path fill="none" stroke-width="1.82" stroke-linecap="round" stroke-linejoin="round" stroke="#000" d="M 46.511719 21.234375 L 20.933594 71.898438 " transform="matrix(1, 0, 0, -1, 10, 110)"/>
+<path fill="none" stroke-width="1.82" stroke-linecap="round" stroke-linejoin="round" stroke="#000" d="M 48.722656 22.085938 L 39.34375 86.125 " transform="matrix(1, 0, 0, -1, 10, 110)"/>
+<path fill="none" stroke-width="1.82" stroke-linecap="round" stroke-linejoin="round" stroke="#000" d="M 51.277344 22.085938 L 60.65625 86.125 " transform="matrix(1, 0, 0, -1, 10, 110)"/>
+<path fill="none" stroke-width="1.82" stroke-linecap="round" stroke-linejoin="round" stroke="#000" d="M 53.488281 21.234375 L 79.066406 71.898438 " transform="matrix(1, 0, 0, -1, 10, 110)"/>
+<path fill="none" stroke-width="1.82" stroke-linecap="round" stroke-linejoin="round" stroke="#000" d="M 54.746094 19.757812 L 89.539062 47.324219 " transform="matrix(1, 0, 0, -1, 10, 110)"/>
+<path fill-rule="evenodd" fill="#ff9f45" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke="#000" d="M 42 15 L 32 14 L 32 5 L 68 5 L 68 14 L 58 15 C 54 19 46 19 42 15 Z M 42 15 " transform="matrix(1, 0, 0, -1, 10, 110)"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="120" height="120" viewBox="0 0 120 120">
+<path fill-rule="evenodd" fill="#ffd23f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke="#000" d="M 55.5 90 C 55.5 93.039062 53.039062 95.5 50 95.5 C 46.960938 95.5 44.5 93.039062 44.5 90 C 44.5 86.960938 46.960938 84.5 50 84.5 C 53.039062 84.5 55.5 86.960938 55.5 90 " transform="matrix(1, 0, 0, -1, 10, 110)"/>
+<path fill-rule="evenodd" fill="#ffd23f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke="#000" d="M 24 24 C 31 34 30 48 32 60 C 34 76 42 84 50 84 C 58 84 66 76 68 60 C 70 48 69 34 76 24 Z M 24 24 " transform="matrix(1, 0, 0, -1, 10, 110)"/>
+<path fill-rule="evenodd" fill="#b57a4a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke="#000" d="M 56.5 15 C 56.5 18.589844 53.589844 21.5 50 21.5 C 46.410156 21.5 43.5 18.589844 43.5 15 C 43.5 11.410156 46.410156 8.5 50 8.5 C 53.589844 8.5 56.5 11.410156 56.5 15 " transform="matrix(1, 0, 0, -1, 10, 110)"/>
+<path fill-rule="evenodd" fill="#ff9f45" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke="#000" d="M 22.5 17 L 77.5 17 C 79.988281 17 82 19.011719 82 21.5 C 82 23.988281 79.988281 26 77.5 26 L 22.5 26 C 20.011719 26 18 23.988281 18 21.5 C 18 19.011719 20.011719 17 22.5 17 Z M 22.5 17 " transform="matrix(1, 0, 0, -1, 10, 110)"/>
+<path fill="none" stroke-width="1.82" stroke-linecap="round" stroke-linejoin="round" stroke="#000" d="M 32.5 62 C 44 58 56 58 67.5 62 " transform="matrix(1, 0, 0, -1, 10, 110)"/>
+<path fill="none" stroke-width="1.82" stroke-linecap="round" stroke-linejoin="round" stroke="#000" d="M 31 38 C 44 34 56 34 69 38 " transform="matrix(1, 0, 0, -1, 10, 110)"/>
+<path fill="none" stroke-width="1.82" stroke-linecap="round" stroke-linejoin="round" stroke="#000" d="M 20 54 C 16 62 16 70 20 78 " transform="matrix(1, 0, 0, -1, 10, 110)"/>
+<path fill="none" stroke-width="1.82" stroke-linecap="round" stroke-linejoin="round" stroke="#000" d="M 13 51.199219 C 9 62 9 70 13 80.800781 " transform="matrix(1, 0, 0, -1, 10, 110)"/>
+<path fill="none" stroke-width="1.82" stroke-linecap="round" stroke-linejoin="round" stroke="#000" d="M 80 54 C 84 62 84 70 80 78 " transform="matrix(1, 0, 0, -1, 10, 110)"/>
+<path fill="none" stroke-width="1.82" stroke-linecap="round" stroke-linejoin="round" stroke="#000" d="M 87 51.199219 C 91 62 91 70 87 80.800781 " transform="matrix(1, 0, 0, -1, 10, 110)"/>
+</svg>
