@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="108" height="108" viewBox="0 0 108 108">
+<path fill-rule="evenodd" fill="#fff3d6" fill-opacity="1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 10 22 L 90 22 L 90 78 L 10 78 Z M 10 22 " transform="matrix(1, 0, 0, -1, 4, 104)"/>
+<path fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 10 22 L 50 52 L 90 22 " transform="matrix(1, 0, 0, -1, 4, 104)"/>
+<path fill-rule="evenodd" fill="#ffe3a8" fill-opacity="1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 10 78 L 50 44 L 90 78 Z M 10 78 " transform="matrix(1, 0, 0, -1, 4, 104)"/>
+<path fill-rule="evenodd" fill="#ef5350" fill-opacity="1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 50 39 C 35.601562 49.800781 42.800781 60.601562 50 53.398438 C 57.199219 60.601562 64.398438 49.800781 50 39 Z M 50 39 " transform="matrix(1, 0, 0, -1, 4, 104)"/>
+</svg>

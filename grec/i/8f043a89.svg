@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="108" height="108" viewBox="0 0 108 108">
+<path fill-rule="evenodd" fill="#ff7b74" fill-opacity="1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 20 14 L 64 8 L 64 52 L 20 58 Z M 20 14 " transform="matrix(1, 0, 0, -1, 4, 104)"/>
+<path fill-rule="evenodd" fill="#d94743" fill-opacity="1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 64 8 L 86 24 L 86 66 L 64 52 Z M 64 8 " transform="matrix(1, 0, 0, -1, 4, 104)"/>
+<path fill-rule="evenodd" fill="#ff9c94" fill-opacity="1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 20 58 L 64 52 L 86 66 L 42 72 Z M 20 58 " transform="matrix(1, 0, 0, -1, 4, 104)"/>
+<path fill-rule="evenodd" fill="rgb(0%, 0%, 0%)" fill-opacity="1" d="M 37.398438 56 C 37.398438 54.121094 35.878906 52.601562 34 52.601562 C 32.121094 52.601562 30.601562 54.121094 30.601562 56 C 30.601562 57.878906 32.121094 59.398438 34 59.398438 C 35.878906 59.398438 37.398438 57.878906 37.398438 56 "/>
+<path fill-rule="evenodd" fill="rgb(0%, 0%, 0%)" fill-opacity="1" d="M 61.398438 84 C 61.398438 82.121094 59.878906 80.601562 58 80.601562 C 56.121094 80.601562 54.601562 82.121094 54.601562 84 C 54.601562 85.878906 56.121094 87.398438 58 87.398438 C 59.878906 87.398438 61.398438 85.878906 61.398438 84 "/>
+<path fill-rule="evenodd" fill="rgb(0%, 0%, 0%)" fill-opacity="1" d="M 49.398438 70 C 49.398438 68.121094 47.878906 66.601562 46 66.601562 C 44.121094 66.601562 42.601562 68.121094 42.601562 70 C 42.601562 71.878906 44.121094 73.398438 46 73.398438 C 47.878906 73.398438 49.398438 71.878906 49.398438 70 "/>
+<path fill-rule="evenodd" fill="rgb(0%, 0%, 0%)" fill-opacity="1" d="M 77 78 C 77 76.34375 75.65625 75 74 75 C 72.34375 75 71 76.34375 71 78 C 71 79.65625 72.34375 81 74 81 C 75.65625 81 77 79.65625 77 78 "/>
+<path fill-rule="evenodd" fill="rgb(0%, 0%, 0%)" fill-opacity="1" d="M 87 54 C 87 52.34375 85.65625 51 84 51 C 82.34375 51 81 52.34375 81 54 C 81 55.65625 82.34375 57 84 57 C 85.65625 57 87 55.65625 87 54 "/>
+<path fill-rule="evenodd" fill="rgb(0%, 0%, 0%)" fill-opacity="1" d="M 61 42 C 61 40.34375 59.65625 39 58 39 C 56.34375 39 55 40.34375 55 42 C 55 43.65625 56.34375 45 58 45 C 59.65625 45 61 43.65625 61 42 "/>
+</svg>
