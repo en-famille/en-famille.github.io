@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="108" height="108" viewBox="0 0 108 108">
+<path fill="none" stroke-width="2.08" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 8 6 L 92 6 " transform="matrix(1, 0, 0, -1, 4, 104)"/>
+<path fill-rule="evenodd" fill="#ff9f45" fill-opacity="1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 92 49 C 92 72.195312 73.195312 91 50 91 C 26.804688 91 8 72.195312 8 49 C 8 25.804688 26.804688 7 50 7 C 73.195312 7 92 25.804688 92 49 " transform="matrix(1, 0, 0, -1, 4, 104)"/>
+<path fill="none" stroke-width="2.34" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 50 7 L 50 91 " transform="matrix(1, 0, 0, -1, 4, 104)"/>
+<path fill="none" stroke-width="2.34" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 8 49 L 92 49 " transform="matrix(1, 0, 0, -1, 4, 104)"/>
+<path fill="none" stroke-width="2.34" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 20.300781 78.699219 C 38 62 38 36 20.300781 19.300781 " transform="matrix(1, 0, 0, -1, 4, 104)"/>
+<path fill="none" stroke-width="2.34" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 79.699219 78.699219 C 62 62 62 36 79.699219 19.300781 " transform="matrix(1, 0, 0, -1, 4, 104)"/>
+</svg>
