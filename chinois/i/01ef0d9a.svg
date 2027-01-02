@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="120" height="120" viewBox="0 0 120 120">
+<path fill-rule="evenodd" fill="#b57a4a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke="#000" d="M 16 24 C 20 14 26 9 32 8 L 76 8 C 84 10 90 18 93 27 C 70 22 40 22 16 24 Z M 16 24 " transform="matrix(1, 0, 0, -1, 10, 110)"/>
+<path fill-rule="evenodd" fill="#d9a26c" stroke-width="2.34" stroke-linecap="round" stroke-linejoin="round" stroke="#000" d="M 50 22 L 54 22 L 54 96 L 50 96 Z M 50 22 " transform="matrix(1, 0, 0, -1, 10, 110)"/>
+<path fill-rule="evenodd" fill="#ef5350" stroke-width="2.34" stroke-linecap="round" stroke-linejoin="round" stroke="#000" d="M 54 96 L 68 92 L 54 88 Z M 54 96 " transform="matrix(1, 0, 0, -1, 10, 110)"/>
+<path fill-rule="evenodd" fill="#fff3d6" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke="#000" d="M 54 84 C 78 78 92 54 86 32 C 76 28 64 28 54 30 C 62 46 62 66 54 84 Z M 54 84 " transform="matrix(1, 0, 0, -1, 10, 110)"/>
+<path fill="none" stroke-width="1.82" stroke-linecap="round" stroke-linejoin="round" stroke="#000" d="M 66 74 C 74 60 76 44 72 30 " transform="matrix(1, 0, 0, -1, 10, 110)"/>
+<path fill-rule="evenodd" fill="#ffd23f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke="#000" d="M 50 80 C 52 64 48 44 42 30 C 34 28 26 29 20 32 C 34 44 44 60 50 80 Z M 50 80 " transform="matrix(1, 0, 0, -1, 10, 110)"/>
+<path fill="none" stroke-width="2.21" stroke-linecap="round" stroke-linejoin="round" stroke="#000" d="M 2 80 C 14 84 24 78 30 86 C 34 93 24 97 22 91 C 21 88 25 87 26 89 " transform="matrix(1, 0, 0, -1, 10, 110)"/>
+<path fill="none" stroke-width="2.21" stroke-linecap="round" stroke-linejoin="round" stroke="#000" d="M 2 66 C 14 70 18 64 24 72 C 28 79 18 83 16 77 C 15 74 19 73 20 75 " transform="matrix(1, 0, 0, -1, 10, 110)"/>
+<path fill="none" stroke-width="2.21" stroke-linecap="round" stroke-linejoin="round" stroke="#000" d="M 2 52 C 14 56 20 50 26 58 C 30 65 20 69 18 63 C 17 60 21 59 22 61 " transform="matrix(1, 0, 0, -1, 10, 110)"/>
+<path fill-rule="evenodd" fill="#6ec1f0" d="M 12 104 C 20 98 28 110 36 104 C 44 98 52 110 60 104 C 68 98 76 110 84 104 C 92 98 100 110 108 104 L 108 110 L 12 110 Z M 12 104 "/>
+<path fill="none" stroke-width="2.34" stroke-linecap="round" stroke-linejoin="round" stroke="#000" d="M 2 6 C 10 12 18 0 26 6 C 34 12 42 0 50 6 C 58 12 66 0 74 6 C 82 12 90 0 98 6 " transform="matrix(1, 0, 0, -1, 10, 110)"/>
+</svg>
